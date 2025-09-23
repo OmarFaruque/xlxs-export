@@ -169,8 +169,6 @@ class XLXS_Export_Backend
             wp_die( 'Order not found' );
         }
 
-        error_log('get order_id: ' . print_r($order_id, true));
-
         // Spreadsheet
         $spreadsheet = new \PhpOffice\PhpSpreadsheet\Spreadsheet();
         $sheet       = $spreadsheet->getActiveSheet();
